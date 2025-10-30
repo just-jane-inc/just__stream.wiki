@@ -1,1 +1,1 @@
-Welcome to the just__stream wiki!
+just home sweet home page
